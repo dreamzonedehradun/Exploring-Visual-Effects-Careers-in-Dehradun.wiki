@@ -1,3 +1,6 @@
+
+![Visual Effects](https://github.com/user-attachments/assets/262b2ca8-c5eb-4063-b7c1-b3f9c19487f6)
+
 The world of [visual effects](https://craftedu.in/craft-courses/craft-creative/animation-vfx-courses-in-dehradun/) (VFX) has become a cornerstone of modern media, powering the magic behind blockbuster films, TV shows, and advertisements. With the rise of digital content creation, VFX is no longer limited to Hollywood; it's making waves in local and global industries alike. In Dehradun, aspiring VFX artists are finding opportunities to explore and excel in this dynamic field.
 
 Why Choose a Career in Visual Effects?
